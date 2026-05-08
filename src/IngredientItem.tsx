@@ -7,7 +7,7 @@ interface Props {
   onDelete: () => void;
 }
 
-const Ingredient = (props: Props) => {
+const IngredientItem = (props: Props) => {
   return (
     <div className="ingredient-item">
       <button className="ingredient-button" onClick={props.onAdd}>
@@ -20,4 +20,4 @@ const Ingredient = (props: Props) => {
   );
 };
 
-export default Ingredient;
+export default IngredientItem;
