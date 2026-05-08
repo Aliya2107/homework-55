@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Ingredient from "./Ingredient";
+import IngredientItem from "./IngredientItem";
 import Burger from "./Burger";
 import "./App.css";
 
@@ -77,7 +77,7 @@ const App = () => {
           );
 
           return (
-            <Ingredient
+            <IngredientItem
               key={ingredient.name}
               name={ingredient.name}
               price={ingredient.price}
